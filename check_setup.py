@@ -19,7 +19,7 @@ REPO_DIR = os.path.dirname(os.path.abspath(__file__))   # the main repo folder (
 
 # Official kit files. Students never change these.
 KIT_FILES = ["AGENTS.md", "CLAUDE.md", "GEMINI.md", "README.md", "01-PREREQUISITES.md",
-             "02-BUILDATHON-DAY-GUIDE.md", "03-PRACTICE.md", "04-AI-TUTOR-GUIDE.md",
+             "02-BUILDATHON-DAY-GUIDE.md", "03-PRACTICE.md", "04-AI-TUTOR-GUIDE.md", "05-FACULTY-TRY-IT.md",
              "check_setup.py", "docs", "learn", ".github", ".vscode/settings.json"]
 
 # A Git "pre-commit hook": Git runs it before every commit. It stops a commit that changes
@@ -31,7 +31,7 @@ HOOK = r"""#!/bin/sh
 git_dir=$(git rev-parse --git-dir)
 # Kit updates (Sync fork + git pull) may create a merge commit: always allow those.
 [ -f "$git_dir/MERGE_HEAD" ] && exit 0
-changed=$(git diff --cached --name-only | grep -E '^(AGENTS\.md|CLAUDE\.md|GEMINI\.md|README\.md|0[1-4]-[A-Z-]+\.md|check_setup\.py|docs/|learn/|\.github/|\.vscode/settings\.json)')
+changed=$(git diff --cached --name-only | grep -E '^(AGENTS\.md|CLAUDE\.md|GEMINI\.md|README\.md|0[1-5]-[A-Z-]+\.md|check_setup\.py|docs/|learn/|\.github/|\.vscode/settings\.json)')
 if [ -n "$changed" ]; then
   echo ""
   echo "  STOP: this commit changes official Buildathon kit files:"

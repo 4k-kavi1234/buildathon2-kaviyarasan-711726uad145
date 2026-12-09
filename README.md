@@ -7,6 +7,8 @@ This repo is your workspace. Everything you make is saved here.
 
 📖 **Read the guides as a website:** https://jeevatrippy.github.io/buildathon2-2026-student/
 
+👩‍🏫 **Faculty?** Start with [For faculty: try the student kit](05-FACULTY-TRY-IT.md).
+
 ---
 
 ## 3 steps

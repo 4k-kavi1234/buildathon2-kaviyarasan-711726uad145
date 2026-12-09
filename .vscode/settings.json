@@ -10,6 +10,7 @@
     "02-BUILDATHON-DAY-GUIDE.md": true,
     "03-PRACTICE.md": true,
     "04-AI-TUTOR-GUIDE.md": true,
+    "05-FACULTY-TRY-IT.md": true,
     "check_setup.py": true,
     "docs/**": true,
     "learn/**": true,
