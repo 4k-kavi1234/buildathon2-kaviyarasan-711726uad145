@@ -60,7 +60,7 @@ GitHub keeps your code online. Your work at Buildathon 2 is saved there.
 
 ## Step 5: Switch on your AI tutor
 
-1. Open the chat: **`Ctrl+Alt+I`** (Mac: `Cmd+Ctrl+I`), or click the chat icon at the top.
+1. **With your kit folder open** (Step 4), open the chat: **`Ctrl+Alt+I`** (Mac: `Cmd+Ctrl+I`), or click the chat icon at the top.
 2. Sign in with **GitHub** and choose the free **Copilot** plan when asked.
 3. At the bottom of the chat, pick **Agent** mode.
 
