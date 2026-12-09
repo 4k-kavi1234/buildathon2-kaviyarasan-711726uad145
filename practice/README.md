@@ -1,6 +1,6 @@
 # ✏️ Practice folder
 
-**Extra** exercises, one file each. Not for the session type-along: that goes in `session1/`, `session2/`, `session3/`.
+**Optional extra exercises, with bonus points ⭐.** Do them after a session if you have time, or after the Buildathon. Push each one you finish: it counts on your fork. (The session type-along is a must, and goes in `session1/`, `session2/`, `session3/`.)
 
 One file for each exercise. The exercises are in **`03-PRACTICE.md`** (or the practice page on the website).
 

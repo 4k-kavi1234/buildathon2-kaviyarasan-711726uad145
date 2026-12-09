@@ -70,6 +70,19 @@ def install_commit_guard():
     return True
 
 
+
+def github_fork_parent(owner, name):
+    """Ask GitHub which repo this one was forked from. Returns 'owner/repo', '' (not a fork) or None (offline)."""
+    import json, urllib.request
+    try:
+        req = urllib.request.Request(f"https://api.github.com/repos/{owner}/{name}",
+                                     headers={"User-Agent": "buildathon2-check-setup"})
+        with urllib.request.urlopen(req, timeout=6) as r:
+            data = json.load(r)
+        return (data.get("parent") or {}).get("full_name", "") if data.get("fork") else ""
+    except Exception:
+        return None
+
 def ok(msg):
     print(f"  [OK] {msg}")
 
@@ -147,9 +160,18 @@ if shutil.which("git"):
                 bad(f"Your fork is called '{name}'. It must be buildathon2-name-regno (e.g. buildathon2-priya-24ucs101).",
                     "Ask your AI tutor: Fix my fork  (rename it on GitHub, then update this folder)")
             else:
-                ok(f"Your fork on GitHub: {owner}/{name}")
+                parent = github_fork_parent(owner, name)
+                if parent is None:
+                    ok(f"Your fork on GitHub: {owner}/{name}")
+                    warn("Couldn't reach GitHub to confirm it's a fork (offline?). Run this again later.")
+                elif parent.lower() == f"{KIT_OWNER}/{KIT_REPO}".lower():
+                    ok(f"Your fork on GitHub: {owner}/{name} (forked from {parent})")
+                else:
+                    bad(f"{owner}/{name} is NOT a fork of {KIT_OWNER}/{KIT_REPO}. Your trainers can't track it.",
+                        "Ask your AI tutor: Fix my fork  (fork the kit on GitHub, then point this folder at it)")
         else:
-            warn("This folder is a Git repo but has no GitHub remote. Clone your fork from GitHub (Get ready, Step 4).")
+            bad("This folder is not linked to GitHub (no remote). Your work can't be saved or tracked.",
+                "Ask your AI tutor: Fix my fork  (fork the kit, then link this folder to YOUR fork)")
 
         # 5. Kit files: protected from commits, and unchanged
         if install_commit_guard():
@@ -164,7 +186,8 @@ if shutil.which("git"):
         else:
             ok("Kit files are unchanged")
     else:
-        warn("This folder is not a Git repo yet. Clone your fork from GitHub (Get ready, Step 4).")
+        bad("This folder is not linked to GitHub (downloaded as a ZIP, or copied?). Your work can't be saved or tracked.",
+            "Ask your AI tutor: Fix my fork  (fork the kit, then clone YOUR fork: Get ready, Steps 3-4)")
 else:
     bad("Git is not installed", "Install Git from git-scm.com (Get ready, Step 2), then reopen VS Code")
 

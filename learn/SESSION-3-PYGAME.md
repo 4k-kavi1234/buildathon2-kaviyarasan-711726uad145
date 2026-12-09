@@ -253,4 +253,4 @@ git commit -m "Session 3: catch the ball"
 git push
 ```
 
-**Next (extra, at home or if you finish early):** 🏋️ practice exercises P1–P3 in [03-PRACTICE.md](../03-PRACTICE.md). They go in `practice/`, not in your session folder, then choose your project tool!
+**Practice ⭐ (optional, bonus points):** exercises P1–P3 in [03-PRACTICE.md](../03-PRACTICE.md), after this session if you have time, or after the Buildathon. They go in `practice/`, not in your session folder, then choose your project tool!

@@ -1,7 +1,7 @@
 # Buildathon 2: Practice Exercises
 
-> **What:** small **extra** exercises, different from the session apps. (The session apps go in `session1/`–`session3/`, not here.)
-> **When:** at home before or after the event, or on the day if you finish early.
+> **Optional, with bonus points ⭐.** The **sessions are a must** (you type along with your trainer in `session1/`–`session3/`). Practice is **extra**: every exercise you finish and push to your fork earns **bonus points**.
+> **When:** after a session if you have time, or **after the Buildathon**. No homework before the event: only *Get ready*.
 > **Where:** in the **`practice/`** folder of your repo. Every exercise already has its own file.
 > **Then:** **push your practice** (see the end of this page). Your trainer can see it on GitHub.
 

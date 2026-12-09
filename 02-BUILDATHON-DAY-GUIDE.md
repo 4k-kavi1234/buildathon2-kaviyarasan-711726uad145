@@ -7,9 +7,9 @@
 ## 🗓️ The day
 
 1. **Kickoff**
-2. ⚡ **Streamlit** type-along → push
-3. 🌐 **Flask** type-along → push
-4. 🎮 **Pygame** type-along → push
+2. ⚡ **Streamlit** type-along → push (a must)
+3. 🌐 **Flask** type-along → push (a must)
+4. 🎮 **Pygame** type-along → push (a must)
 5. 💡 **Choose** your tool and your idea
 6. 🔨 **Build** your project
 7. 📤 **Final push** and the **After form**
@@ -17,6 +17,8 @@
 At each part, tell your AI tutor where you are: `Session 1 started`, `Session 1 done`, `Project: Flask`, `Final push` ([all keywords](04-AI-TUTOR-GUIDE.md#keywords-tell-your-tutor-where-you-are)).
 
 Your trainer tells you the times. Fell behind in a session? Copy the step you missed from the session notes in `learn/`.
+
+⭐ **Practice is optional, with bonus points:** after a session if you have time, or after the Buildathon ([9 exercises](03-PRACTICE.md), in `practice/`). Push each one you finish.
 
 📤 **After each session, save your work to GitHub** (stop your app first). From any folder in your repo:
 ```powershell

@@ -21,10 +21,10 @@ This repo is your workspace. Everything you make is saved here.
 
 | Part | What you do | Where you type |
 |---|---|---|
-| 3 sessions (with your trainer) | Your trainer shows the **slides** and builds a small app live. **You type the same app** at the same time | `session1/bmi.py` · `session2/app.py` · `session3/catch.py` |
+| 3 sessions (with your trainer) ✅ **must** | Your trainer shows the **slides** and builds a small app live. **You type the same app** at the same time, then **push** | `session1/bmi.py` · `session2/app.py` · `session3/catch.py` |
 | Fell behind? | Copy the step you missed from the **session notes** (same app as the slides) | [Streamlit](learn/SESSION-1-STREAMLIT.md) · [Flask](learn/SESSION-2-FLASK.md) · [Pygame](learn/SESSION-3-PYGAME.md) |
 | Your project | Pick **one** tool and build your own idea | **one** `project-…` folder |
-| Extra practice (at home, or if you finish early) | [9 small exercises](03-PRACTICE.md), different from the sessions. 🟢 Easy and 🔴 Hard show the code, 🟡 Medium you write yourself | `practice/` |
+| Practice ⭐ **optional, bonus points** | [9 small exercises](03-PRACTICE.md), after a session if you have time, or after the Buildathon. Push each one you finish | `practice/` |
 
 🖥️ The slides are on the website.
 
