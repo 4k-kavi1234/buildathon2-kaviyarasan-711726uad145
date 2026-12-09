@@ -202,4 +202,4 @@ git commit -m "Session 1: BMI calculator"
 git push
 ```
 
-**Next:** 🏋️ practice exercises S1–S3 in [03-PRACTICE.md](../03-PRACTICE.md).
+**Next (extra, at home or if you finish early):** 🏋️ practice exercises S1–S3 in [03-PRACTICE.md](../03-PRACTICE.md). They go in `practice/`, not in your session folder.

@@ -13,15 +13,20 @@ This repo is your workspace. Everything you make is saved here.
 
 | | What | Where |
 |---|---|---|
-| 1️⃣ | **Get ready** at home: fork this kit and open it in VS Code | [Get ready before you come](01-PREREQUISITES.md) |
-| 2️⃣ | Type **`Start my setup`** in the AI tutor chat. It guides you through the rest | [Your AI tutor starts here](04-AI-TUTOR-GUIDE.md) |
+| 1️⃣ | **Get ready** at home: **fork** this kit (name it `buildathon2-name-regno`) and open your fork in Antigravity | [Get ready before you come](01-PREREQUISITES.md) |
+| 2️⃣ | Say **hi** to the AI tutor. It checks your kit and guides you through the rest | [Your AI tutor starts here](04-AI-TUTOR-GUIDE.md) |
 | 3️⃣ | Come on your day, learn, and build | [Event day](02-BUILDATHON-DAY-GUIDE.md) |
 
-## While you learn
+## How the day works
 
-- 📚 **Session notes** (every step, with code to copy): [Streamlit](learn/SESSION-1-STREAMLIT.md) · [Flask](learn/SESSION-2-FLASK.md) · [Pygame](learn/SESSION-3-PYGAME.md)
-- 🖥️ **Slides:** on the website
-- 🏋️ **Practice:** [9 exercises](03-PRACTICE.md). 🟢 Easy and 🔴 Hard show the code, 🟡 Medium you write yourself
+| Part | What you do | Where you type |
+|---|---|---|
+| 3 sessions (with your trainer) | Your trainer shows the **slides** and builds a small app live. **You type the same app** at the same time | `session1/bmi.py` · `session2/app.py` · `session3/catch.py` |
+| Fell behind? | Copy the step you missed from the **session notes** (same app as the slides) | [Streamlit](learn/SESSION-1-STREAMLIT.md) · [Flask](learn/SESSION-2-FLASK.md) · [Pygame](learn/SESSION-3-PYGAME.md) |
+| Your project | Pick **one** tool and build your own idea | **one** `project-…` folder |
+| Extra practice (at home, or if you finish early) | [9 small exercises](03-PRACTICE.md), different from the sessions. 🟢 Easy and 🔴 Hard show the code, 🟡 Medium you write yourself | `practice/` |
+
+🖥️ The slides are on the website.
 
 ## Your folders
 

@@ -1,5 +1,7 @@
 # ✏️ Practice folder
 
+**Extra** exercises, one file each. Not for the session type-along: that goes in `session1/`, `session2/`, `session3/`.
+
 One file for each exercise. The exercises are in **`03-PRACTICE.md`** (or the practice page on the website).
 
 | Level | What you get | What you do |

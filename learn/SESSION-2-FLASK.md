@@ -283,4 +283,4 @@ git commit -m "Session 2: guestbook"
 git push
 ```
 
-**Next:** 🏋️ practice exercises F1–F3 in [03-PRACTICE.md](../03-PRACTICE.md).
+**Next (extra, at home or if you finish early):** 🏋️ practice exercises F1–F3 in [03-PRACTICE.md](../03-PRACTICE.md). They go in `practice/`, not in your session folder.

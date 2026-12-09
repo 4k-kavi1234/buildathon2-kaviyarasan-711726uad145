@@ -86,7 +86,7 @@ hr{border:0;border-top:1px solid var(--line);margin:2em 0}
 <main data-page="04-ai-tutor-guide">
 <h1 id="your-ai-tutor-starts-here">Your AI Tutor Starts Here</h1>
 <blockquote>
-<p>Your kit has an <strong>AI tutor</strong>: a chat inside VS Code that knows Buildathon 2.
+<p>Your kit has an <strong>AI tutor</strong>: the agent chat in <strong>Antigravity</strong> (or Copilot in VS Code) that knows Buildathon 2.
 It helps you <strong>set up</strong> and <strong>learn</strong>. It does <strong>not</strong> write your project for you.</p>
 </blockquote>
 <hr />
@@ -120,16 +120,11 @@ It helps you <strong>set up</strong> and <strong>learn</strong>. It does <strong
 <hr />
 <h2 id="open-it-the-right-way">Open it the right way</h2>
 <ol>
-<li>Open the <strong>main</strong> folder <code>buildathon2-name-regno</code> in VS Code (not a folder inside it). Click <strong>Trust</strong> if asked.</li>
-<li>Open the chat: <strong><code>Ctrl+Alt+I</code></strong> (Mac: <code>Cmd+Ctrl+I</code>).</li>
-<li>Pick the mode at the bottom of the chat:
-<ul>
-<li><strong>Agent</strong>: for setup and GitHub. It can run a command for you, but asks first.</li>
-<li><strong>Ask</strong>: for questions about code. It only answers.</li>
-</ul>
-</li>
+<li>Open the <strong>main</strong> folder <code>buildathon2-name-regno</code> in Antigravity (<strong>File → Open Folder</strong>, not a folder inside it). Click <strong>Trust</strong> if asked.</li>
+<li>Open the <strong>Agent</strong> panel: <strong><code>Ctrl+L</code></strong> (Mac: <code>Cmd+L</code>), and start a <strong>new conversation</strong>.</li>
+<li>Say <strong>hi</strong>. It checks your kit first (<code>check_setup.py</code>), then tells you what to do next.</li>
 </ol>
-<p>Grey &quot;ghost text&quot; while you type is <strong>switched off on purpose</strong>. The chat still works.</p>
+<p>It asks before it runs a command: read what it will run, then accept. Autocomplete stays <strong>off</strong>: you type your own code.</p>
 <hr />
 <h2 id="keywords-tell-your-tutor-where-you-are">Keywords: tell your tutor where you are</h2>
 <p>Type these in the chat. Your tutor then knows your folder, your notes and how to help.</p>
@@ -143,7 +138,11 @@ It helps you <strong>set up</strong> and <strong>learn</strong>. It does <strong
 <tbody>
 <tr>
 <td>Setting up at home</td>
-<td><code>Start my setup</code> · coming back: <code>Continue my setup</code></td>
+<td><code>hi</code> or <code>Start my setup</code> · coming back: <code>Continue my setup</code></td>
+</tr>
+<tr>
+<td>Forked wrong, or cloned the original kit</td>
+<td><code>Fix my fork</code></td>
 </tr>
 <tr>
 <td>Your trainer starts a session</td>
@@ -185,13 +184,14 @@ It should say <strong>no, kindly</strong>, and ask you a question instead.</p>
 <li>Limit used up? Use the session notes in <code>learn/</code>, ask a neighbour, or raise your hand.</li>
 </ul>
 <hr />
-<h2 id="using-google-antigravity-instead">Using Google Antigravity instead?</h2>
+<h2 id="using-vs-code--copilot-instead">Using VS Code + Copilot instead?</h2>
 <ol>
-<li>Install it from <strong>https://antigravity.google/</strong> and sign in.</li>
-<li><strong>Open Folder</strong> → <code>buildathon2-name-regno</code>. It reads the same tutor rules.</li>
-<li>In <strong>Settings</strong>, switch <strong>off</strong> <em>Autocomplete</em> and <em>Supercomplete</em>.</li>
-<li>Open the agent chat and type <code>Start my setup</code>.</li>
+<li>Install <strong>VS Code</strong>: <strong>https://code.visualstudio.com/</strong>. On Windows, tick <strong>&quot;Add to PATH&quot;</strong>.</li>
+<li><strong>Source Control → Clone Repository</strong> → paste <strong>your fork's link</strong> → <strong>Open</strong> → <strong>Trust</strong>.</li>
+<li>Open the chat: <strong><code>Ctrl+Alt+I</code></strong> (Mac: <code>Cmd+Ctrl+I</code>). Sign in with <strong>GitHub</strong>, choose the free <strong>Copilot</strong> plan, and pick <strong>Agent</strong> mode at the bottom.</li>
+<li>Say <strong>hi</strong>. It reads the same tutor rules.</li>
 </ol>
+<p>The free Copilot plan has <strong>far fewer messages</strong> than Antigravity, so keep each message complete.</p>
 
 </main>
 </div>

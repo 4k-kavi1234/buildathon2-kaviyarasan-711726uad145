@@ -1,6 +1,6 @@
 # Your AI Tutor Starts Here
 
-> Your kit has an **AI tutor**: a chat inside VS Code that knows Buildathon 2.
+> Your kit has an **AI tutor**: the agent chat in **Antigravity** (or Copilot in VS Code) that knows Buildathon 2.
 > It helps you **set up** and **learn**. It does **not** write your project for you.
 
 ---
@@ -18,13 +18,11 @@
 
 ## Open it the right way
 
-1. Open the **main** folder `buildathon2-name-regno` in VS Code (not a folder inside it). Click **Trust** if asked.
-2. Open the chat: **`Ctrl+Alt+I`** (Mac: `Cmd+Ctrl+I`).
-3. Pick the mode at the bottom of the chat:
-   - **Agent**: for setup and GitHub. It can run a command for you, but asks first.
-   - **Ask**: for questions about code. It only answers.
+1. Open the **main** folder `buildathon2-name-regno` in Antigravity (**File → Open Folder**, not a folder inside it). Click **Trust** if asked.
+2. Open the **Agent** panel: **`Ctrl+L`** (Mac: `Cmd+L`), and start a **new conversation**.
+3. Say **hi**. It checks your kit first (`check_setup.py`), then tells you what to do next.
 
-Grey "ghost text" while you type is **switched off on purpose**. The chat still works.
+It asks before it runs a command: read what it will run, then accept. Autocomplete stays **off**: you type your own code.
 
 ---
 
@@ -34,7 +32,8 @@ Type these in the chat. Your tutor then knows your folder, your notes and how to
 
 | When | Type |
 |---|---|
-| Setting up at home | `Start my setup` · coming back: `Continue my setup` |
+| Setting up at home | `hi` or `Start my setup` · coming back: `Continue my setup` |
+| Forked wrong, or cloned the original kit | `Fix my fork` |
 | Your trainer starts a session | `Session 1 started` · `Session 2 started` · `Session 3 started` |
 | A session ends | `Session 1 done` (it helps you push) |
 | Doing a practice exercise | `Practice S2` (or F1, P3…) |
@@ -63,9 +62,11 @@ If it writes the whole app: open the **main** folder again (File → Open Folder
 
 ---
 
-## Using Google Antigravity instead?
+## Using VS Code + Copilot instead?
 
-1. Install it from **https://antigravity.google/** and sign in.
-2. **Open Folder** → `buildathon2-name-regno`. It reads the same tutor rules.
-3. In **Settings**, switch **off** *Autocomplete* and *Supercomplete*.
-4. Open the agent chat and type `Start my setup`.
+1. Install **VS Code**: **https://code.visualstudio.com/**. On Windows, tick **"Add to PATH"**.
+2. **Source Control → Clone Repository** → paste **your fork's link** → **Open** → **Trust**.
+3. Open the chat: **`Ctrl+Alt+I`** (Mac: `Cmd+Ctrl+I`). Sign in with **GitHub**, choose the free **Copilot** plan, and pick **Agent** mode at the bottom.
+4. Say **hi**. It reads the same tutor rules.
+
+The free Copilot plan has **far fewer messages** than Antigravity, so keep each message complete.

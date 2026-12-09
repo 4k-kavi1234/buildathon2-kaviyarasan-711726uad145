@@ -253,4 +253,4 @@ git commit -m "Session 3: catch the ball"
 git push
 ```
 
-**Next:** 🏋️ practice exercises P1–P3 in [03-PRACTICE.md](../03-PRACTICE.md), then choose your project tool!
+**Next (extra, at home or if you finish early):** 🏋️ practice exercises P1–P3 in [03-PRACTICE.md](../03-PRACTICE.md). They go in `practice/`, not in your session folder, then choose your project tool!

@@ -1,6 +1,7 @@
 # Buildathon 2: Practice Exercises
 
-> **When:** after each type-along session, at home before the event, or on the day if you finish early.
+> **What:** small **extra** exercises, different from the session apps. (The session apps go in `session1/`–`session3/`, not here.)
+> **When:** at home before or after the event, or on the day if you finish early.
 > **Where:** in the **`practice/`** folder of your repo. Every exercise already has its own file.
 > **Then:** **push your practice** (see the end of this page). Your trainer can see it on GitHub.
 

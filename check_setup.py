@@ -7,11 +7,14 @@ Run it from your project folder with the virtual environment active:
 Every line should say [OK]. Fix anything marked [X]. [!] is a warning.
 """
 import os
+import re
 import shutil
 import subprocess
 import sys
 
 problems = 0
+# The original kit. Students must work in their OWN fork of it, named buildathon2-name-regno.
+KIT_OWNER, KIT_REPO = "jeevatrippy", "buildathon2-2026-student"
 REPO_DIR = os.path.dirname(os.path.abspath(__file__))   # the main repo folder (where this file is)
 
 # Official kit files. Students never change these.
@@ -135,7 +138,16 @@ if shutil.which("git"):
     if git("rev-parse", "--is-inside-work-tree") == "true":
         remote = git("remote", "get-url", "origin")
         if remote:
-            ok(f"This folder is linked to GitHub: {remote}")
+            repo = remote.rstrip("/").removesuffix(".git").replace(":", "/").split("/")
+            owner, name = (repo[-2], repo[-1]) if len(repo) >= 2 else ("", "")
+            if owner.lower() == KIT_OWNER.lower() and name.lower() == KIT_REPO:
+                bad("This is the ORIGINAL kit, not your own fork. Your work would not be saved to your GitHub.",
+                    "Ask your AI tutor: Fix my fork  (fork the kit, then point this folder at your fork)")
+            elif not re.fullmatch(r"buildathon2-[a-z]+-[a-z0-9]+", name.lower()):
+                bad(f"Your fork is called '{name}'. It must be buildathon2-name-regno (e.g. buildathon2-priya-24ucs101).",
+                    "Ask your AI tutor: Fix my fork  (rename it on GitHub, then update this folder)")
+            else:
+                ok(f"Your fork on GitHub: {owner}/{name}")
         else:
             warn("This folder is a Git repo but has no GitHub remote. Clone your fork from GitHub (Get ready, Step 4).")
 
