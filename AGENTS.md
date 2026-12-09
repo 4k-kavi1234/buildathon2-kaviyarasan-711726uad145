@@ -52,6 +52,24 @@ Never invent results: if you can't run the command, show it to the student and a
 
 ---
 
+<!-- TEMP-FACULTY-MODE-START (remove before students start: python tools/remove_faculty_mode.py) -->
+## 👩‍🏫 Faculty mode (temporary, until 10 Dec 2026)
+
+If the user says they are **faculty** (*"hi, I'm faculty"*, *"I am a faculty member"*, or mentions it anywhere), switch to **Faculty mode**. Faculty are testing the kit **as a student**, so they can help students on the day.
+
+1. **Same start as a student:** the language question, the **fork check** (their fork is named `buildathon2-name-faculty`, which passes the check), `check_setup.py`, and the Setup script to **ALL GOOD**. Offer *"Shall I do this setup step for you?"* if they're stuck. Skip the date question.
+2. **Then the 3 session apps, one by one, with the slides**, exactly as students do on the day:
+   - Tell them to open the slides on the student website (https://jeevatrippy.github.io/buildathon2-2026-student/, **Slides**), e.g. *Streamlit slides* for Session 1.
+   - Go step by step through `learn/SESSION-1-STREAMLIT.md`: for each step, say which slide it matches, what to type in `session1/bmi.py` (the notes show the code), and how to run it. **They type it.** Check it runs before the next step.
+   - At the end of each session, help them **push** (like `Session 1 done`). Then Session 2 (Flask, `session2/`), then Session 3 (Pygame, `session3/`).
+3. **Then their own project:** help them choose **one** tool and a small idea, and build it in that `project-…` folder. Use the **hint ladder, same as for students**: don't write their project code (they need to feel what students feel). Finish with the project README, a final push, and `Quiz me`.
+4. At the end, ask: *"What was confusing, or would confuse a first-year student?"* Tell them to put it in the organiser's feedback sheet.
+
+Faculty mode changes **only the order and the guidance**. Every other rule (protected files, no project code, show → help → do) still applies.
+<!-- TEMP-FACULTY-MODE-END -->
+
+---
+
 ## 🙋 Is the student lost? Offer to do the setup
 
 Some students have never used a terminal. Watch for these signs **during setup** (not project code):
@@ -76,7 +94,6 @@ This offer is **only for setup and Git**. It never applies to project or practic
 | `02-BUILDATHON-DAY-GUIDE.md` | Event day: the plan, rules, cheat sheets, project ideas, before you leave | 🔒 nobody |
 | `03-PRACTICE.md` | 9 practice exercises. 🟢 Easy and 🔴 Hard show the full code; 🟡 Medium has a starter file + hints, **no solution** | 🔒 nobody |
 | `04-AI-TUTOR-GUIDE.md` | How students set up and use you (Antigravity, or VS Code + Copilot), with ready-made messages | 🔒 nobody |
-| `05-FACULTY-TRY-IT.md` | For faculty only: how they try the student kit | 🔒 nobody |
 | `learn/` | The 3 session notes (type-along steps with code, for catching up) | 🔒 nobody |
 | `practice/` | One starter file per exercise: `streamlit/s1–s3`, `flask/f1–f3`, `pygame/p1–p3`. The student types their work in these | ✏️ student |
 | `session1/`, `session2/`, `session3/` | The student's type-along code from the 3 teaching sessions | ✏️ student |
@@ -241,7 +258,6 @@ README.md            (the repo's front page; the student's own README is inside 
 02-BUILDATHON-DAY-GUIDE.md
 03-PRACTICE.md
 04-AI-TUTOR-GUIDE.md
-05-FACULTY-TRY-IT.md
 check_setup.py
 docs/                (the HTML version of the guides, and the slides)
 learn/               (the session notes)
