@@ -2,6 +2,7 @@
 
 > 🖥️ **Slides:** [Pygame slides](../docs/slides/pygame-slides.html) (on the website: press → to step through the code line by line, **F** for fullscreen)
 > **Your file:** `session3/catch.py` · **Fell behind?** Copy the step you missed, or the full code at the end.
+> 🤖 **Tell your AI tutor:** `Session 3 started` (at the start) and `Session 3 done` (at the end).
 
 **You'll learn:** the **game loop** (events → update → draw), screen coordinates, keyboard movement, collisions and a score.
 

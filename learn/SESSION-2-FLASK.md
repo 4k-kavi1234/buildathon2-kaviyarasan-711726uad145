@@ -2,6 +2,7 @@
 
 > 🖥️ **Slides:** [Flask slides](../docs/slides/flask-slides.html) (on the website: press → to step through the code line by line, **F** for fullscreen)
 > **Your files:** `session2/app.py` and `session2/templates/index.html` · **Fell behind?** Copy the step you missed, or the full code at the end.
+> 🤖 **Tell your AI tutor:** `Session 2 started` (at the start) and `Session 2 done` (at the end).
 
 **You'll learn:** how the web works (**request → route → response**), routes, templates, and forms that send data with POST.
 

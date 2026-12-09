@@ -5,7 +5,7 @@
 Learn **Streamlit, Flask and Pygame** in one day, then build **your own project**.
 This repo is your workspace. Everything you make is saved here.
 
-📖 **Read the guides as a website:** https://jeevatrippy.github.io/buildathon2-student/
+📖 **Read the guides as a website:** https://jeevatrippy.github.io/buildathon2-2026-student/
 
 ---
 

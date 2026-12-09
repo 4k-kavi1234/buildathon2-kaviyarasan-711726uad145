@@ -14,6 +14,8 @@
 6. 🔨 **Build** your project
 7. 📤 **Final push** and the **After form**
 
+At each part, tell your AI tutor where you are: `Session 1 started`, `Session 1 done`, `Project: Flask`, `Final push` ([all keywords](04-AI-TUTOR-GUIDE.md#keywords-tell-your-tutor-where-you-are)).
+
 Your trainer tells you the times. Fell behind in a session? Copy the step you missed from the session notes in `learn/`.
 
 📤 **After each session, save your work to GitHub** (stop your app first). From any folder in your repo:

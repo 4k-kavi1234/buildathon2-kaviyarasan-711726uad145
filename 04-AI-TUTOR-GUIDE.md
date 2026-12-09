@@ -28,17 +28,21 @@ Grey "ghost text" while you type is **switched off on purpose**. The chat still 
 
 ---
 
-## Messages to copy
+## Keywords: tell your tutor where you are
 
-| When | Type this |
+Type these in the chat. Your tutor then knows your folder, your notes and how to help.
+
+| When | Type |
 |---|---|
-| First time | `Start my setup` |
-| Coming back | `Continue my setup` |
-| Error | `What does this error mean? (paste the red text)` |
-| Fell behind in a session | `I'm in session 2. What am I missing compared with the session notes?` |
-| Medium practice | `I'm on S2, TODO 3. Give me one hint, not the answer.` |
-| Project idea | `Give me 3 small Flask project ideas. I'll pick one.` |
-| Saving your work | `Help me push my work to GitHub.` |
+| Setting up at home | `Start my setup` · coming back: `Continue my setup` |
+| Your trainer starts a session | `Session 1 started` · `Session 2 started` · `Session 3 started` |
+| A session ends | `Session 1 done` (it helps you push) |
+| Doing a practice exercise | `Practice S2` (or F1, P3…) |
+| You start your project | `Project: Streamlit` · `Project: Flask` · `Project: Pygame` |
+| End of the day | `Final push` |
+| Check you understand your code | `Quiz me` |
+
+In a **new chat**, type your keyword again. Then ask your question in one clear message, with the full error if there is one.
 
 ---
 

@@ -2,6 +2,7 @@
 
 > 🖥️ **Slides:** [Streamlit slides](../docs/slides/streamlit-slides.html) (on the website: press → to step through the code line by line, **F** for fullscreen)
 > **Your file:** `session1/bmi.py` · **Fell behind?** Copy the step you missed, or the full code at the end, and catch up.
+> 🤖 **Tell your AI tutor:** `Session 1 started` (at the start) and `Session 1 done` (at the end).
 
 **You'll learn:** how to run a Streamlit app, inputs, a button, `if / elif`, layout with columns, and the big idea: **the script reruns on every click**.
 

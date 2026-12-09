@@ -39,7 +39,7 @@ GitHub keeps your code online. Your work at Buildathon 2 is saved there.
 
 **Fork** = make your own copy of the kit on GitHub.
 
-1. Open the kit link your trainer shared: `https://github.com/jeevatrippy/buildathon2-student`
+1. Open the kit link your trainer shared: `https://github.com/jeevatrippy/buildathon2-2026-student`
 2. Click **Fork** (top right).
 3. **Repository name:** `buildathon2-yourname` (for example `buildathon2-priya`). Click **Create fork**.
 
