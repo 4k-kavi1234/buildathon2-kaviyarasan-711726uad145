@@ -41,20 +41,20 @@ GitHub keeps your code online. Your work at Buildathon 2 is saved there.
 
 1. Open the kit link your trainer shared: `https://github.com/jeevatrippy/buildathon2-2026-student`
 2. Click **Fork** (top right).
-3. **Repository name:** `buildathon2-yourname` (for example `buildathon2-priya`). Click **Create fork**.
+3. **Repository name:** `buildathon2-name-regno`: your first name and your **register number**, small letters, no spaces. For example `buildathon2-priya-24ucs101`. Click **Create fork**.
 
 ---
 
 ## Step 4: Open your copy in VS Code
 
 1. Open VS Code. Click the **Source Control** icon on the left, then **Clone Repository**, then **Clone from GitHub**.
-2. Sign in to GitHub when asked, and pick **`buildathon2-yourname`**.
+2. Sign in to GitHub when asked, and pick **`buildathon2-name-regno`**.
 3. Choose a place to save it (for example **Documents**), then click **Open**.
 4. If VS Code asks **"Do you trust the authors?"**, click **Yes, I trust**.
 
 ✅ On the left you see `AGENTS.md`, `learn`, `practice` and the `project-…` folders.
 
-> ⚠️ Always open this **main** folder (`buildathon2-yourname`). Your AI tutor only knows its rules there.
+> ⚠️ Always open this **main** folder (`buildathon2-name-regno`). Your AI tutor only knows its rules there.
 
 ---
 

@@ -18,7 +18,7 @@
 
 ## Open it the right way
 
-1. Open the **main** folder `buildathon2-yourname` in VS Code (not a folder inside it). Click **Trust** if asked.
+1. Open the **main** folder `buildathon2-name-regno` in VS Code (not a folder inside it). Click **Trust** if asked.
 2. Open the chat: **`Ctrl+Alt+I`** (Mac: `Cmd+Ctrl+I`).
 3. Pick the mode at the bottom of the chat:
    - **Agent**: for setup and GitHub. It can run a command for you, but asks first.
@@ -66,6 +66,6 @@ If it writes the whole app: open the **main** folder again (File → Open Folder
 ## Using Google Antigravity instead?
 
 1. Install it from **https://antigravity.google/** and sign in.
-2. **Open Folder** → `buildathon2-yourname`. It reads the same tutor rules.
+2. **Open Folder** → `buildathon2-name-regno`. It reads the same tutor rules.
 3. In **Settings**, switch **off** *Autocomplete* and *Supercomplete*.
 4. Open the agent chat and type `Start my setup`.
