@@ -13,6 +13,7 @@
 | Help you save and push to GitHub | Give you full answers to Medium practice |
 | Explain errors in simple words | Change the kit files or its own rules |
 | Give hints, and explain any line you ask about | Choose your project idea for you |
+| **Help fully with Sessions 1–3** and 🟢 Easy / 🔴 Hard practice: show the code, explain it, help you catch up | Give code for your **project**: there it guides and gives hints, and **you** write it |
 
 ---
 
