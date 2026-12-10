@@ -44,7 +44,7 @@ GitHub keeps your code online. Your work at Buildathon 2 is saved there.
 
 1. Open the kit link your trainer shared: `https://github.com/jeevatrippy/buildathon2-2026-student` (sign in to GitHub).
 2. Click **Fork** (top right).
-3. **Repository name:** `buildathon2-name-regno`: your first name and your **register number**, small letters, no spaces. For example `buildathon2-priya-24ucs101`. Click **Create fork**.
+3. **Repository name:** `buildathon2-name-regno`: your first name and your **register number**, small letters, no spaces. For example `buildathon2-priya-711726ucs101`. Click **Create fork**.
 4. ✅ The page now shows **`your-username/buildathon2-name-regno`** and, under it, *forked from jeevatrippy/buildathon2-2026-student*. Copy this page's link from the address bar.
 
 ---
